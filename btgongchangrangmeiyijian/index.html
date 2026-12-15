@@ -1,0 +1,1213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BT工厂_BT工厂官方网站_BT工厂品牌中心</title>
+<meta name="description" content="BT工厂是面向智能硬件与自动化生产的现代制造品牌，提供从研发打样到批量交付的一站式BT工厂解决方案，覆盖柔性产线、品质管理、数字化车间与全球交付服务。">
+<meta name="keywords" content="BT工厂,BT工厂官方网站,智能制造,柔性产线,自动化生产,数字化车间">
+<meta name="author" content="BT工厂">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="canonical" href="https://www.btfactory.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BT工厂_BT工厂官方网站_BT工厂品牌中心">
+<meta property="og:description" content="BT工厂提供从研发打样到批量交付的一站式智能制造解决方案，覆盖柔性产线、品质管理、数字化车间与全球交付服务。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1b6f8f;
+  --brand-3:#2b9bb8;
+  --accent:#f2a33a;
+  --accent-2:#e8773c;
+  --ink:#16242e;
+  --ink-2:#3f5665;
+  --muted:#6b8394;
+  --line:#d8e4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --success:#1c8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,61,92,.10);
+  --shadow-sm:0 4px 14px rgba(15,61,92,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;transition:color .2s ease;}
+a:hover,a:focus-visible{color:var(--accent-2);}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+ul,ol{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0;color:var(--brand);font-weight:700;letter-spacing:.2px;}
+p{margin:0 0 1em;}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+
+/* ---------- 顶部提示条 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#eaf6fb;font-size:.82rem;letter-spacing:.4px;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 1.25rem;flex-wrap:wrap;}
+.topbar strong{color:#fff;}
+
+/* ---------- 头部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 1.25rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.3rem;font-weight:800;color:var(--brand);letter-spacing:1px;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--brand);
+  cursor:pointer;
+}
+.nav-list{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+.nav-list a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  display:inline-block;
+}
+.nav-list a:hover{background:#e9f4f9;color:var(--brand);}
+.nav-list a.active{background:var(--brand);color:#fff;}
+.nav-cta{
+  background:var(--accent);color:#2b1a00 !important;
+  padding:.5rem 1.05rem;border-radius:999px;font-weight:700;font-size:.92rem;
+}
+.nav-cta:hover{background:var(--accent-2)!important;color:#fff!important;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#eaf6fb;
+  background:
+    radial-gradient(900px 400px at 15% 10%,rgba(43,155,184,.55),transparent 60%),
+    linear-gradient(120deg,#0b2e47,#0f3d5c 45%,#1b6f8f);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:56px 56px;opacity:.55;pointer-events:none;
+}
+.hero .container{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.4rem 1.25rem 3.8rem;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;
+  color:#ffd9a3;
+}
+.hero h1{color:#fff;font-size:clamp(1.8rem,3.6vw,2.85rem);margin:1rem 0 .9rem;}
+.hero h1 em{font-style:normal;color:#ffd087;}
+.hero-lead{color:#cfe6f2;font-size:1.03rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#2b1a00;}
+.btn-primary:hover{background:var(--accent-2);color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,119,60,.35);}
+.btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.4);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;}
+.hero-stats div{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.85rem 1rem;
+}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.8rem;color:#b7d6e6;letter-spacing:.5px;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/11;}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.eyebrow{
+  color:var(--brand-3);font-weight:700;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,2rem);margin-bottom:.6rem;}
+.section-head p{color:var(--ink-2);}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f0f6fa);}
+.dark-bg{background:linear-gradient(140deg,#0c2b42,#124a6b);color:#dbeaf3;}
+.dark-bg h2,.dark-bg h3{color:#fff;}
+.dark-bg .section-head p{color:#b8d3e2;}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  height:100%;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdbe8;}
+.card h3{font-size:1.06rem;margin-bottom:.5rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6rem;}
+.card-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e4f2f8,#d4ebf5);color:var(--brand-2);
+  font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.tag-line{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem;}
+.tag{
+  font-size:.76rem;padding:.18rem .6rem;border-radius:999px;
+  background:#e8f3f8;color:var(--brand-2);border:1px solid #d4e8f1;
+}
+
+/* ---------- 筛选与搜索 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  justify-content:space-between;margin-bottom:1.6rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .4rem .35rem .95rem;min-width:min(100%,280px);
+  box-shadow:var(--shadow-sm);
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;flex:1;min-width:80px;
+  background:transparent;color:var(--ink);font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--brand-2);color:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:background .2s ease;
+}
+.search-box button:hover{background:var(--brand);}
+.result-hint{font-size:.86rem;color:var(--muted);margin-bottom:1rem;min-height:1.4em;}
+
+/* ---------- 产品/方案卡片 ---------- */
+.solution-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow-sm);transition:transform .22s ease,box-shadow .22s ease;
+}
+.solution-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.solution-media{position:relative;overflow:hidden;background:#dbeaf2;}
+.solution-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.solution-card:hover .solution-media img{transform:scale(1.06);}
+.solution-badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(15,61,92,.88);color:#fff;
+  font-size:.74rem;padding:.24rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.solution-body{padding:1.2rem 1.3rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.solution-body h3{font-size:1.08rem;margin-bottom:.45rem;}
+.solution-body p{font-size:.92rem;color:var(--ink-2);flex:1;}
+.solution-actions{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.35rem .85rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent-2);}
+.like-btn.liked{background:#fff2e2;border-color:var(--accent);color:var(--accent-2);font-weight:700;}
+.fav-btn.saved{background:#eaf7f1;border-color:var(--success);color:var(--success);font-weight:700;}
+.fav-btn.saved::before{content:"★";}
+.fav-btn::before{content:"☆";}
+
+/* ---------- 数据条 ---------- */
+.metrics{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem;
+}
+.metric{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem 1.2rem;text-align:left;box-shadow:var(--shadow-sm);
+}
+.metric b{display:block;font-size:1.75rem;color:var(--brand-2);line-height:1.2;}
+.metric span{font-size:.85rem;color:var(--muted);}
+.dark-bg .metric{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);box-shadow:none;}
+.dark-bg .metric b{color:#ffd087;}
+.dark-bg .metric span{color:#b7d6e6;}
+
+/* ---------- 流程时间线 ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem;}
+.timeline::before{
+  content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand-3),#bfdbe8);
+}
+.timeline li{position:relative;padding-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-3);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.3rem;}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* ---------- 新闻 ---------- */
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem 1.25rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.news-date{
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;
+  border-radius:12px;padding:.6rem .4rem;text-align:center;line-height:1.25;
+}
+.news-date b{display:block;font-size:1.35rem;}
+.news-date span{font-size:.76rem;opacity:.9;}
+.news-item h3{font-size:1.02rem;margin-bottom:.35rem;}
+.news-item p{font-size:.92rem;color:var(--ink-2);margin:.35rem 0 .6rem;}
+.link-more{font-size:.85rem;font-weight:700;color:var(--brand-2);}
+.link-more:hover{color:var(--accent-2);}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f3fafd;}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand-3);font-size:1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem;}
+
+/* ---------- 评论/口碑 ---------- */
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem;
+  box-shadow:var(--shadow-sm);
+}
+.comment-head{display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.86rem;color:var(--muted);}
+.comment-name{font-weight:700;color:var(--brand);font-size:.95rem;}
+.comment p{font-size:.93rem;color:var(--ink-2);margin:.55rem 0 .7rem;}
+.comment-more{font-size:.85rem;border:none;background:none;color:var(--brand-2);cursor:pointer;font-family:inherit;padding:0;font-weight:700;}
+.comment-more:hover{color:var(--accent-2);}
+.comment-extra{display:none;font-size:.88rem;color:var(--muted);border-left:3px solid #d4e8f1;padding-left:.75rem;margin-top:.6rem;}
+.comment-extra.show{display:block;}
+
+/* ---------- 联系/CTA ---------- */
+.cta-panel{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 70%,var(--brand-3));
+  color:#eaf6fb;border-radius:22px;padding:2.4rem clamp(1.2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 44px rgba(15,61,92,.28);
+}
+.cta-panel h2{color:#fff;font-size:clamp(1.35rem,2.3vw,1.9rem);margin-bottom:.6rem;}
+.cta-panel p{color:#cfe6f2;margin-bottom:0;}
+.cta-actions{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:flex-end;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0a2335;color:#a9c5d6;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.5px;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a{color:#a9c5d6;}
+.site-footer a:hover{color:#ffd087;}
+.footer-brand{font-size:1.15rem;font-weight:800;color:#fff;display:flex;align-items:center;gap:.55rem;margin-bottom:.7rem;}
+.footer-brand .logo-mark{width:34px;height:34px;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#7d9ccc;
+}
+
+/* ---------- 浮动按钮 & Toast ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 22px rgba(15,61,92,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--brand-2);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0a2335;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:99;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- 弹窗 ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,26,40,.55);z-index:120;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem 1.6rem 1.4rem;box-shadow:0 26px 60px rgba(0,0,0,.32);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem;}
+.modal p{font-size:.93rem;color:var(--ink-2);}
+.modal-close{
+  float:right;border:none;background:#eef5f9;color:var(--brand);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:#dceded;}
+.form-row{margin-bottom:.9rem;}
+.form-row label{display:block;font-size:.86rem;font-weight:700;color:var(--brand);margin-bottom:.3rem;}
+.form-row input,.form-row textarea,.form-row select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfdfe;
+}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{
+  outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(43,155,184,.16);
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-panel{grid-template-columns:1fr;}
+  .cta-actions{justify-content:flex-start;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav-list{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    padding:.6rem 0 0;gap:.15rem;
+  }
+  .nav-list.open{display:flex;}
+  .nav-wrap{flex-wrap:wrap;}
+  .nav-list a{padding:.7rem .9rem;border-radius:10px;}
+  .nav-cta{text-align:center;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .metrics{grid-template-columns:1fr 1fr;gap:.7rem;}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .news-item{grid-template-columns:1fr;gap:.7rem;}
+  .news-date{display:flex;align-items:baseline;justify-content:center;gap:.5rem;}
+  .news-date b{font-size:1.1rem;}
+  section{padding:2.4rem 0;}
+  .hero .container{padding:2.2rem 1.25rem 2.6rem;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span><strong>BT工厂</strong> · 智能硬件与自动化制造一站式服务</span>
+    <span>服务热线：400-820-6699 ｜ 交付周期透明可查</span>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="BT工厂 首页">
+      <span class="logo-mark">BT</span>
+      <span>BT工厂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="打开导航菜单">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">品牌概况</a></li>
+        <li><a href="#capability">制造能力</a></li>
+        <li><a href="#solutions">解决方案</a></li>
+        <li><a href="#process">交付流程</a></li>
+        <li><a href="#news">工厂动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">预约参观</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div>
+        <span class="hero-tag">◆ BT工厂 · 柔性制造 · 数字化车间</span>
+        <h1 id="heroTitle">BT工厂：让每一件产品都拥有<em>可复用的制造能力</em></h1>
+        <p class="hero-lead">BT工厂专注智能硬件与自动化设备的中小批量制造，从结构件加工、电子组装到整机测试，提供研发打样、工程验证与批量交付的完整闭环。我们相信，制造不是交付终点，而是品牌持续进化的起点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">查看BT工厂解决方案</a>
+          <a class="btn btn-ghost" href="#contact">预约实地参观</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12年</b><span>制造经验积累</span></div>
+          <div><b>86条</b><span>柔性生产单元</span></div>
+          <div><b>99.2%</b><span>批次一次通过率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80" alt="BT工厂数字化车间内的自动化生产线与工程师协同作业场景" width="1200" height="825" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌概况 -->
+  <section id="about" class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Brand Overview</div>
+        <h2 id="aboutTitle">BT工厂是谁：一家长在产线里的制造伙伴</h2>
+        <p>BT工厂起步于华南电子制造集群，最初以精密结构件加工和治具开发为主，随后逐步延伸到SMT贴装、整机组装与自动化检测。今天的BT工厂，更像是一间把工程能力、产线弹性与数据系统装进同一个屋檐下的制造实验室。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon">研</div>
+          <h3>工程先行的制造逻辑</h3>
+          <p>BT工厂在项目启动阶段就介入DFM与DFA评估，提前识别薄壁件变形、装配干涉、测试工位瓶颈等风险，把制造问题解决在图纸阶段，而不是等到量产才补救。</p>
+          <div class="tag-line"><span class="tag">DFM评审</span><span class="tag">工艺预演</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon">柔</div>
+          <h3>小批量也能认真做</h3>
+          <p>BT工厂采用模块化产线与快速换线机制，支持几十件到数万件的多批次混线生产。换型时间被压缩到小时级，让早期市场验证和小众机型也能获得稳定品质。</p>
+          <div class="tag-line"><span class="tag">柔性单元</span><span class="tag">快速换线</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon">数</div>
+          <h3>数据驱动的品质闭环</h3>
+          <p>关键工位的数据被自动采集并关联批次，BT工厂为每个订单建立追溯档案。异常发生时，可以在数十分钟内定位到具体机台、模具与操作班次，缩短纠偏周期。</p>
+          <div class="tag-line"><span class="tag">全流程追溯</span><span class="tag">SPC看板</span></div>
+        </article>
+      </div>
+      <div class="metrics" style="margin-top:1.8rem;">
+        <div class="metric"><b>98%</b><span>客户复购与转介绍比例</span></div>
+        <div class="metric"><b>24h</b><span>工程问题首次响应</span></div>
+        <div class="metric"><b>6大</b><span>覆盖行业制造场景</span></div>
+        <div class="metric"><b>36国</b><span>产品交付目的地</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制造能力 -->
+  <section id="capability" aria-labelledby="capTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Manufacturing Capability</div>
+        <h2 id="capTitle">BT工厂的制造能力矩阵</h2>
+        <p>BT工厂把制造能力拆解为可组合的模块，客户既可以只采购单一工序，也可以委托整机交付。每个模块都配备独立的品质标准与数据接口，方便后续扩产与复制。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>精密结构件加工</h3>
+          <p>覆盖CNC、冲压、压铸与表面处理，BT工厂在铝合金薄壁件与不锈钢外观件上积累了大量工艺参数库。</p>
+        </article>
+        <article class="card">
+          <h3>电子装联与测试</h3>
+          <p>多条SMT产线配合AOI、X-Ray与功能测试工位，BT工厂对高密度板卡与混合工艺组装有成熟方案。</p>
+        </article>
+        <article class="card">
+          <h3>整机组装与包装</h3>
+          <p>装配线采用防错工装与视检引导，BT工厂可完成整机上电老化、包装跌落与运输模拟测试。</p>
+        </article>
+        <article class="card">
+          <h3>自动化产线集成</h3>
+          <p>针对重复性高、精度要求严的工序，BT工厂提供机械手上下料、视觉检测与数据上云的集成服务。</p>
+        </article>
+        <article class="card">
+          <h3>模具与治具开发</h3>
+          <p>内部模具中心支持快速开模与修模，BT工厂为客户提供从结构验证到量产模具的完整链条。</p>
+        </article>
+        <article class="card">
+          <h3>仓储与物流协同</h3>
+          <p>BT工厂通过WMS与客户系统对接，实现备料、齐套与发运的可视化协同，减少停线等待。</p>
+        </article>
+        <article class="card">
+          <h3>合规与认证支持</h3>
+          <p>协助梳理安规、EMC与环保合规要求，BT工厂配合客户完成认证样机制作与测试整改。</p>
+        </article>
+        <article class="card">
+          <h3>小批量打样服务</h3>
+          <p>72小时内完成工程样机制作，BT工厂为早期验证提供低门槛、可迭代的打样通道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 解决方案（筛选+搜索+点赞收藏） -->
+  <section id="solutions" class="alt-bg" aria-labelledby="solTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">BT工厂 Solutions</div>
+        <h2 id="solTitle">按场景选择的BT工厂解决方案</h2>
+        <p>不同阶段的客户对制造的需求并不相同。BT工厂把常见场景整理成若干方案，你可以通过标签筛选或关键词搜索快速定位，看看哪一种更贴近你当下的交付节奏。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="filterChips" role="group" aria-label="方案标签筛选">
+          <button class="chip active" data-filter="all">全部方案</button>
+          <button class="chip" data-filter="打样">快速打样</button>
+          <button class="chip" data-filter="量产">规模量产</button>
+          <button class="chip" data-filter="智能">智能化升级</button>
+          <button class="chip" data-filter="海外">海外交付</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search" aria-label="搜索BT工厂方案">
+          <input type="search" id="searchInput" placeholder="搜索方案，如：柔性产线" aria-label="输入关键词搜索方案">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前显示全部 6 个BT工厂方案。</p>
+
+      <div class="grid grid-3" id="solutionGrid">
+
+        <article class="solution-card" data-tags="打样 智能">
+          <div class="solution-media">
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=80" alt="BT工厂快速打样中心的工程样机与测试治具" loading="lazy">
+            <span class="solution-badge">快速打样</span>
+          </div>
+          <div class="solution-body">
+            <h3>工程样机72小时通道</h3>
+            <p>面向处于验证期的硬件团队，BT工厂将打样流程标准化：图纸预审、简模验证、手工装配与功能初测同步推进，72小时内交付可上电的工程样机。</p>
+            <div class="solution-actions">
+              <button class="like-btn" data-likes="128">👍 点赞 <span class="count">128</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution-card" data-tags="量产 海外">
+          <div class="solution-media">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80" alt="BT工厂规模量产车间内的自动化贴装产线" loading="lazy">
+            <span class="solution-badge">规模量产</span>
+          </div>
+          <div class="solution-body">
+            <h3>多批次混线量产交付</h3>
+            <p>当订单出现多型号、小批量并行的特征，BT工厂通过柔性单元与快速换型机制，让不同机型在同一产线上柔性切换，交付节奏稳定可控。</p>
+            <div class="solution-actions">
+              <button class="like-btn" data-likes="96">👍 点赞 <span class="count">96</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution-card" data-tags="智能">
+          <div class="solution-media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="BT工厂服务器与数据看板支撑的数字化车间系统" loading="lazy">
+            <span class="solution-badge">智能化升级</span>
+          </div>
+          <div class="solution-body">
+            <h3>数字化车间改造</h3>
+            <p>为存量产线加装数据采集与看板系统，BT工厂帮助客户把设备状态、工序良率与在制品数量搬到屏幕上，让生产决策从经验走向数据。</p>
+            <div class="solution-actions">
+              <button class="like-btn" data-likes="74">👍 点赞 <span class="count">74</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution-card" data-tags="海外 量产">
+          <div class="solution-media">
+            <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80" alt="BT工厂出口包装与集装箱发运作业现场" loading="lazy">
+            <span class="solution-badge">海外交付</span>
+          </div>
+          <div class="solution-body">
+            <h3>出口合规与跨境履约</h3>
+            <p>BT工厂熟悉海外客户的包装规范、认证文件与物流节点要求，提供从工厂验货到港前交付的全链路支持，降低跨境沟通成本。</p>
+            <div class="solution-actions">
+              <button class="like-btn" data-likes="63">👍 点赞 <span class="count">63</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution-card" data-tags="智能 量产">
+          <div class="solution-media">
+            <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=900&q=80" alt="BT工厂自动化机械臂与视觉检测工位" loading="lazy">
+            <span class="solution-badge">智能化升级</span>
+          </div>
+          <div class="solution-body">
+            <h3>机器视觉检测工位</h3>
+            <p>针对外观划痕、装配漏件与字符错印等人工易漏检项目，BT工厂部署视觉检测工位，输出缺陷样本与统计报告，持续优化检测阈值。</p>
+            <div class="solution-actions">
+              <button class="like-btn" data-likes="89">👍 点赞 <span class="count">89</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution-card" data-tags="打样 海外">
+          <div class="solution-media">
+            <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80" alt="BT工厂工程师与客户沟通样机验证需求的会议场景" loading="lazy">
+            <span class="solution-badge">快速打样</span>
+          </div>
+          <div class="solution-body">
+            <h3>跨境项目联合工程评审</h3>
+            <p>面向海外初创团队，BT工厂提供远程联合评审与样机代收代测服务，用一套共享的工艺清单对齐标准，缩短跨国验证的往返时间。</p>
+            <div class="solution-actions">
+              <button class="like-btn" data-likes="52">👍 点赞 <span class="count">52</span></button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="process" class="dark-bg" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Delivery Process</div>
+        <h2 id="processTitle">BT工厂的六步交付流程</h2>
+        <p>一个项目从需求到交付，BT工厂用六个相对固定的节点来管理节奏。每个节点都有明确的交付物与确认人，避免多人协作时的信息错位。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <h3>01 需求澄清与可行性评估</h3>
+          <p>BT工厂工程师与客户共同拆解产品结构、数量预期与交付节点，输出初步工艺路线与风险提示。</p>
+        </li>
+        <li>
+          <h3>02 图纸评审与DFM建议</h3>
+          <p>围绕可制造性提出修改建议，标注关键尺寸公差与重点工序，形成评审记录并双方确认。</p>
+        </li>
+        <li>
+          <h3>03 打样与小批验证</h3>
+          <p>制作工程样机并进行功能与装配验证，BT工厂同步收集测试数据，作为量产工艺的输入。</p>
+        </li>
+        <li>
+          <h3>04 产线准备与首件确认</h3>
+          <p>完成工装治具、作业指导书与检验标准的准备，首件由品质与工程双人签认后方可批量生产。</p>
+        </li>
+        <li>
+          <h3>05 批量生产与过程监控</h3>
+          <p>按批次采集关键工序数据，BT工厂每日推送进度与良率摘要，异常情况触发即时纠偏流程。</p>
+        </li>
+        <li>
+          <h3>06 出货检验与交付闭环</h3>
+          <p>完成出货检验、包装确认与文件归档，BT工厂在交付后继续保留追溯档案，支持后续补货与改良。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Factory News</div>
+        <h2 id="newsTitle">BT工厂最新动态与观察</h2>
+        <p>来自BT工厂一线车间的进展记录，以及我们对制造趋势的持续跟踪。内容持续更新，欢迎对照你的项目阶段查阅。</p>
+      </div>
+      <div class="grid" style="gap:1rem;">
+        <article class="news-item">
+          <div class="news-date"><b>12/03</b><span>2026</span></div>
+          <div>
+            <h3>BT工厂第三期柔性产线完成调试</h3>
+            <p>新增的六条柔性生产单元已完成带料试跑，换型时间进一步压缩，BT工厂对多型号并行的订单响应速度明显提升，预计下月起承接新增打样转量产项目。</p>
+            <a class="link-more" href="#contact">了解产线开放档期 →</a>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>11/18</b><span>2026</span></div>
+          <div>
+            <h3>BT工厂上线批次追溯看板</h3>
+            <p>新版追溯看板把来料、工序、检测与出货四个环节的数据串成一条链，客户可以实时查看自己在制订单的质量分布，减少沟通成本。</p>
+            <a class="link-more" href="#capability">查看能力矩阵 →</a>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>10/27</b><span>2026</span></div>
+          <div>
+            <h3>面向海外客户的联合评审窗口开放</h3>
+            <p>BT工厂为跨境项目开设固定时段的联合评审窗口，覆盖 evenings 时段，帮助海外团队在本地工作时间完成图纸与工艺确认。</p>
+            <a class="link-more" href="#solutions">查看海外交付方案 →</a>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>09/15</b><span>2026</span></div>
+          <div>
+            <h3>BT工厂内部模具中心完成扩容</h3>
+            <p>模具中心新增三台加工设备与一套在线检测装置，修模周期缩短，BT工厂在结构件打样与量产之间的衔接更为顺滑。</p>
+            <a class="link-more" href="#about">了解BT工厂概况 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑/评论 -->
+  <section class="alt-bg" aria-labelledby="voiceTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Client Voices</div>
+        <h2 id="voiceTitle">来自合作团队的真实反馈</h2>
+        <p>以下反馈来自BT工厂的长期合作客户，内容围绕交付节奏、品质稳定与沟通效率展开，供你在选择制造伙伴时参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="comment">
+          <div class="comment-head">
+            <span class="comment-name">陈先生 · 智能穿戴品牌研发负责人</span>
+            <span>2026/11</span>
+          </div>
+          <p>“BT工厂在打样阶段就帮我们发现了壳体装配干涉的问题，比我们原计划提前两周进入量产准备。工程师给的建议很具体，不是泛泛而谈。”</p>
+          <button class="comment-more" type="button">展开更多 ›</button>
+          <div class="comment-extra">补充反馈：BT工厂提供的首件确认流程清晰，品质与工程双签让我们对批量一致性更有信心，后续两批追加订单的良率都保持稳定。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="comment-name">林女士 · 工业设备采购经理</span>
+            <span>2026/10</span>
+          </div>
+          <p>“我们同时有三款机型小批量并行，BT工厂用混线方式解决了换型频繁的问题，交期没有因为型号多而失控，这点很难得。”</p>
+          <button class="comment-more" type="button">展开更多 ›</button>
+          <div class="comment-extra">补充反馈：过程数据的每日摘要让我们不用频繁开会也能掌握进度，异常触发时的响应速度也在可接受范围内。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="comment-name">Grace · 海外硬件初创团队</span>
+            <span>2026/09</span>
+          </div>
+          <p>“跨时区协作是不小的挑战，BT工厂的联合评审窗口帮我们省下了大量往返确认的时间，样机寄回时的测试报告也写得足够详细。”</p>
+          <button class="comment-more" type="button">展开更多 ›</button>
+          <div class="comment-extra">补充反馈：出口包装与文件准备比我们预期的更完整，到港后的清关环节没有出现反复补充资料的情况。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="comment-name">周工 · 自动化设备结构工程师</span>
+            <span>2026/08</span>
+          </div>
+          <p>“治具和模具在BT工厂内部解决，沟通链路短了很多。结构件改款时，修模速度比外部模具厂快，项目节奏更容易把控。”</p>
+          <button class="comment-more" type="button">展开更多 ›</button>
+          <div class="comment-extra">补充反馈：视觉检测工位上线后，外观漏检的情况明显减少，统计报告也能作为我们改进设计的依据。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">关于BT工厂的常见问题</h2>
+        <p>我们把客户最常问到的几个问题整理如下，涉及起订量、周期、品质与追溯。若没有找到答案，可以直接通过页面底部的入口联系我们。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">BT工厂的最小起订量是多少？<span class="arrow">▾</span></button>
+          <div class="faq-a">BT工厂对打样阶段不设硬性起订量，单件也可承接；进入量产阶段后，会根据结构复杂度、材料采购与治具摊销情况给出建议批量。多数项目的量产门槛在数百件量级，具体以工程评估为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">BT工厂的打样周期一般多长？<span class="arrow">▾</span></button>
+          <div class="faq-a">在图纸与材料确认完备的前提下，BT工厂通常可在72小时内交付工程样机。涉及定制模具或特殊表面处理时，周期会相应延长，工程师会在评审阶段给出明确的时间表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保证批量生产的一致性？<span class="arrow">▾</span></button>
+          <div class="faq-a">BT工厂通过首件双签、关键工序数据采集与出货前全检三层机制控制一致性。每个批次都会生成追溯档案，记录机台、模具、班次与检验结果，便于后续问题定位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">BT工厂能否配合海外客户的合规要求？<span class="arrow">▾</span></button>
+          <div class="faq-a">可以。BT工厂协助梳理安规、EMC与环保合规要求，并配合完成认证样机制作与整改。出口包装与随附文件也纳入交付清单，减少跨境履约中的反复沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">工厂参观与审厂如何预约？<span class="arrow">▾</span></button>
+          <div class="faq-a">通过页面底部的预约入口提交访问意向，BT工厂会在两个工作日内回复可安排的时段。审厂客户可提前告知关注的重点工序，我们会准备对应的资料与现场讲解。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-panel">
+        <div>
+          <h2 id="ctaTitle">把你的项目交给BT工厂，从一次坦诚的工程对话开始</h2>
+          <p>告诉我们你的产品形态、目标数量与期望节点，BT工厂会在两个工作日内给出初步工艺建议与可执行的时间安排。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openModal" type="button">提交预约信息</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark">BT</span> BT工厂</div>
+        <p style="font-size:.88rem;">BT工厂专注智能硬件与自动化制造，提供研发打样、工程验证、批量生产与数字化车间改造的一站式服务。</p>
+        <p style="font-size:.88rem;margin:0;">服务热线：400-820-6699<br>工作时间：周一至周六 08:30–18:30</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌概况</a></li>
+          <li><a href="#capability">制造能力</a></li>
+          <li><a href="#solutions">解决方案</a></li>
+          <li><a href="#process">交付流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务模块</h3>
+        <ul>
+          <li><a href="#solutions">快速打样</a></li>
+          <li><a href="#solutions">规模量产</a></li>
+          <li><a href="#solutions">智能化升级</a></li>
+          <li><a href="#solutions">海外交付</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#news">BT工厂动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约参观</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BT工厂 版权所有 ｜ 粤ICP备2026120300号</span>
+      <span>关键词：BT工厂 · 智能制造 · 柔性产线 · 数字化车间</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 预约弹窗 -->
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">预约BT工厂参观 / 项目沟通</h3>
+    <p>请填写以下信息，BT工厂会在两个工作日内与你确认具体时间与议程。</p>
+    <form id="visitForm" novalidate>
+      <div class="form-row">
+        <label for="fName">联系人</label>
+        <input id="fName" name="name" type="text" placeholder="请输入您的姓名" required>
+      </div>
+      <div class="form-row">
+        <label for="fPhone">联系方式</label>
+        <input id="fPhone" name="phone" type="text" placeholder="手机号或邮箱" required>
+      </div>
+      <div class="form-row">
+        <label for="fType">关注内容</label>
+        <select id="fType" name="type">
+          <option value="快速打样">快速打样</option>
+          <option value="规模量产">规模量产</option>
+          <option value="智能化升级">智能化升级</option>
+          <option value="海外交付">海外交付</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="fMsg">项目简述</label>
+        <textarea id="fMsg" name="msg" rows="3" placeholder="产品形态、预计数量与期望节点"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%;">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 方案筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = document.querySelectorAll('#solutionGrid .solution-card');
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchKw = !kw || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      resultHint.textContent = '没有找到匹配的BT工厂方案，试试其他关键词或切换标签。';
+    } else {
+      resultHint.textContent = '当前显示 ' + visible + ' 个BT工厂方案。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(!searchInput.value.trim()) showToast('已显示全部BT工厂方案');
+    else showToast('已按关键词筛选BT工厂方案');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var now = parseInt(countEl.textContent, 10) || 0;
+      if(liked){
+        countEl.textContent = now + 1;
+        showToast('感谢点赞，已记录你对这个BT工厂方案的关注');
+      } else {
+        countEl.textContent = Math.max(base, now - 1);
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏该BT工厂方案，可在下次回访时查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  document.querySelectorAll('.comment-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var extra = btn.nextElementSibling;
+      var open = extra.classList.toggle('show');
+      btn.textContent = open ? '收起 ‹' : '展开更多 ›';
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享给同事');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('页面链接已复制，欢迎分享给同事');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* ---------- 预约弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var modalClose = document.getElementById('modalClose');
+  var visitForm = document.getElementById('visitForm');
+
+  openModal.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('fName').focus();
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  visitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var phone = document.getElementById('fPhone').value.trim();
+    if(!name || !phone){
+      showToast('请先填写联系人与联系方式');
+      return;
+    }
+    modalMask.classList.remove('show');
+    visitForm.reset();
+    showToast('预约已提交，BT工厂将在两个工作日内与您联系');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    highlightNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['about','capability','solutions','process','news','faq'];
+  var navLinks = {};
+  sections.forEach(function(id){
+    var link = document.querySelector('#navList a[href="#' + id + '"]');
+    if(link) navLinks[id] = link;
+  });
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    Object.keys(navLinks).forEach(function(id){
+      navLinks[id].classList.toggle('active', id === current);
+    });
+  }
+  highlightNav();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.btfactory.example/#org",
+      "name": "BT工厂",
+      "alternateName": "BT工厂智能制造",
+      "url": "https://www.btfactory.example/",
+      "logo": "https://www.btfactory.example/logo.png",
+      "description": "BT工厂是面向智能硬件与自动化生产的现代制造品牌，提供从研发打样到批量交付的一站式解决方案。",
+      "foundingDate": "2014",
+      "areaServed": "中国及海外市场",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "400-820-6699",
+        "contactType": "sales",
+        "availableLanguage": ["zh-CN", "en"]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.btfactory.example/#website",
+      "url": "https://www.btfactory.example/",
+      "name": "BT工厂官方网站",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.btfactory.example/#org"},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.btfactory.example/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+  </html>
